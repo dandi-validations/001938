@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 32978
+By severity:
+  ERROR: 11106
+  WARNING: 20443
+  INFO: 1429
+By validator:
+  nwbinspector: 20443
+  pynwb: 11106
+  dandi: 1429
+By standard:
+  N/A: 20443
+  NWB: 11106
+  DANDI-LAYOUT: 1429
